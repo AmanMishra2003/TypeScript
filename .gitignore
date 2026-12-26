@@ -1,0 +1,8 @@
+# npm dependencies
+node_modules/
+
+# TypeScript build output
+dist/
+
+# TypeScript incremental build cache
+*.tsbuildinfo
