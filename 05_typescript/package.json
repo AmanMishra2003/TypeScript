@@ -1,0 +1,18 @@
+{
+  "name": "05_typescript",
+  "version": "1.0.0",
+  "description": "This folder is reserved for TypeScript lesson materials. It currently contains no source files or project configuration.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node dist/typenarrowing.js",
+    "dev": "npx tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "typescript": "^7.1.2"
+  }
+}
