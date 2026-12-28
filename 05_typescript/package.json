@@ -6,8 +6,7 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node dist/typenarrowing.js",
-    "dev": "npx tsc"
+    "start": "node dist/interfaces_generic_type.js"
   },
   "keywords": [],
   "author": "",
